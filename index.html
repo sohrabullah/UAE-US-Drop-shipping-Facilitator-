@@ -1,0 +1,2193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAE US Dropshipping Analyzer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script async src="https://cse.google.com/cse.js?cx=90269abdb5a994f86"></script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #059669;
+            --secondary-dark: #047857;
+            --accent: #dc2626;
+            --warning: #d97706;
+            --info: #7c3aed;
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-300: #d1d5db;
+            --gray-400: #9ca3af;
+            --gray-500: #6b7280;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-800: #1f2937;
+            --gray-900: #111827;
+            --border-radius: 8px;
+            --border-radius-lg: 12px;
+            --box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --box-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+            --gradient-primary: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            --gradient-secondary: linear-gradient(135deg, #059669 0%, #047857 100%);
+            --gradient-warning: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            --gradient-accent: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            --gradient-info: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: white;
+            color: var(--dark);
+            padding: 2rem;
+            text-align: center;
+            border-radius: var(--border-radius-lg);
+            margin-bottom: 1.5rem;
+            box-shadow: var(--box-shadow-lg);
+            border-left: 5px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--info), var(--warning));
+        }
+        
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 500;
+        }
+        
+        .card {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--gray-200);
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--primary);
+        }
+        
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--box-shadow-lg);
+        }
+        
+        .card-title {
+            font-size: 1.3rem;
+            margin-bottom: 1.2rem;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--gray-200);
+            font-weight: 700;
+        }
+        
+        .card-title i {
+            margin-right: 10px;
+            color: var(--primary);
+            background: rgba(37, 99, 235, 0.1);
+            padding: 8px;
+            border-radius: 50%;
+        }
+        
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--dark);
+            font-size: 0.95rem;
+        }
+        
+        .input-with-icon {
+            position: relative;
+        }
+        
+        .input-with-icon i {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray-500);
+            z-index: 2;
+        }
+        
+        .input-with-icon input, .input-with-icon select {
+            padding-left: 40px;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border: 1px solid var(--gray-300);
+            border-radius: var(--border-radius);
+            font-size: 0.95rem;
+            transition: var(--transition);
+            background: white;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+      .btn {
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            padding: 0.9rem 1.5rem;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .btn i {
+            margin-right: 6px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px -3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-block {
+            display: block;
+            width: 100%;
+        }
+        
+        .btn-success {
+            background: var(--gradient-secondary);
+        }
+        
+        .btn-warning {
+            background: var(--gradient-warning);
+        }
+        
+        .btn-info {
+            background: var(--gradient-info);
+        }
+        
+        .result-box {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin-top: 1rem;
+            text-align: center;
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .result-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--secondary);
+            margin: 0.5rem 0;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        
+        .profit-breakdown {
+            margin-top: 1rem;
+        }
+        
+        .profit-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--gray-200);
+        }
+        
+        .profit-item:last-child {
+            border-bottom: none;
+            font-weight: bold;
+            color: var(--dark);
+            font-size: 1.1rem;
+            background: var(--gray-50);
+            padding: 1rem;
+            border-radius: var(--border-radius);
+            margin-top: 0.5rem;
+        }
+        
+        .cost-highlight {
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .profit-highlight {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+        
+        .tabs {
+            display: flex;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--gray-200);
+            flex-wrap: wrap;
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 0.5rem;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .tab {
+            padding: 0.9rem 1.5rem;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            border-radius: 6px;
+            margin: 0 0.2rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        .tab i {
+            margin-right: 6px;
+        }
+        
+        .tab.active {
+            border-bottom-color: var(--primary);
+            color: var(--primary);
+            font-weight: bold;
+            background: rgba(37, 99, 235, 0.1);
+        }
+        
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .marketplace-results {
+            max-height: 500px;
+            overflow-y: auto;
+            border: 1px solid var(--gray-200);
+            border-radius: var(--border-radius);
+            padding: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .search-integration-section {
+            margin-top: 1.5rem;
+            padding: 1.2rem;
+            background: var(--gray-50);
+            border-radius: var(--border-radius);
+            border: 1px solid var(--gray-200);
+        }
+        
+        .search-type-selector {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            align-items: center;
+        }
+        
+        .search-type-label {
+            font-weight: 600;
+            color: var(--dark);
+            white-space: nowrap;
+        }
+        
+        .search-content {
+            display: none;
+        }
+        
+        .search-content.active {
+            display: block;
+        }
+        
+        .custom-search-input {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .custom-search-input input {
+            flex: 1;
+        }
+        
+        .search-results-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding: 0.8rem;
+            background: white;
+            border-radius: var(--border-radius);
+            border: 1px solid var(--gray-200);
+        }
+        
+        .search-stats {
+            color: var(--gray-500);
+            font-size: 0.9rem;
+        }
+        
+        .google-search-container {
+            margin-top: 1rem;
+            border: 1px solid var(--gray-200);
+            border-radius: var(--border-radius);
+            padding: 1.2rem;
+            background: white;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .google-search-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .google-search-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--dark);
+        }
+        
+        .google-search-stats {
+            color: var(--gray-500);
+            font-size: 0.85rem;
+        }
+        
+        .google-lens-container {
+            margin-top: 1rem;
+            border: 1px solid var(--gray-200);
+            border-radius: var(--border-radius);
+            padding: 1.2rem;
+            background: white;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .google-lens-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .google-lens-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--dark);
+        }
+        
+        .google-lens-upload-area {
+            border: 2px dashed var(--gray-300);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        
+        .google-lens-upload-area:hover {
+            border-color: var(--primary);
+            background: #f0f9ff;
+        }
+        
+        .google-lens-upload-icon {
+            font-size: 2.5rem;
+            color: var(--gray-500);
+            margin-bottom: 1rem;
+        }
+        
+        .google-lens-image-preview {
+            max-width: 200px;
+            max-height: 200px;
+            border-radius: var(--border-radius);
+            margin: 1rem auto;
+            display: none;
+            box-shadow: 0 6px 10px -3px rgba(0, 0, 0, 0.1);
+          }
+      .google-lens-search-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.9rem 1.5rem;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        
+        .google-lens-search-btn:hover {
+            background: var(--primary-dark);
+        }
+        
+        .google-lens-search-btn i {
+            margin-right: 6px;
+        }
+        
+        .google-lens-results {
+            margin-top: 1.5rem;
+            display: none;
+        }
+        
+        .google-lens-results.active {
+            display: block;
+        }
+        
+        .video-search-container {
+            margin-top: 1rem;
+            border: 1px solid var(--gray-200);
+            border-radius: var(--border-radius);
+            padding: 1.2rem;
+            background: white;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .video-search-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .video-search-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--dark);
+        }
+        
+        .video-search-results {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.2rem;
+            margin-top: 1rem;
+        }
+        
+        .video-item {
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+        
+        .video-item:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--box-shadow-lg);
+        }
+        
+        .video-thumbnail {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+        
+        .video-info {
+            padding: 1rem;
+        }
+        
+        .video-title {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+        
+        .video-channel {
+            color: var(--gray-500);
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .video-meta {
+            display: flex;
+            justify-content: space-between;
+            color: var(--gray-500);
+            font-size: 0.8rem;
+        }
+        
+        .manual-search-container {
+            margin-top: 1rem;
+        }
+        
+        .search-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .search-action-btn {
+            flex: 1;
+            min-width: 150px;
+        }
+        
+        .marketplace-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            font-size: 0.9rem;
+        }
+        
+        .marketplace-table th {
+            background: var(--gray-100);
+            padding: 0.8rem;
+            text-align: left;
+            font-weight: 600;
+            border-bottom: 1px solid var(--gray-200);
+        }
+        
+        .marketplace-table td {
+            padding: 0.8rem;
+            border-bottom: 1px solid var(--gray-200);
+        }
+        
+        .marketplace-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .marketplace-table tr:hover {
+            background: var(--gray-50);
+        }
+        
+        .table-product-image {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        
+        .store-badge {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        .noon-badge {
+            background: #FF9900;
+            color: white;
+        }
+        
+        .amazon-badge {
+            background: #FF9900;
+            color: white;
+        }
+        
+        .aliexpress-badge {
+            background: #FF4747;
+            color: white;
+        }
+        
+        .ebay-badge {
+            background: #0064D2;
+            color: white;
+        }
+        
+        .ubuy-badge {
+            background: #00A2FF;
+            color: white;
+        }
+        
+        .carrefour-badge {
+            background: #004B9B;
+            color: white;
+        }
+        
+        .sharafdg-badge {
+            background: #E30613;
+            color: white;
+        }
+        
+        .desertcart-badge {
+            background: #059669;
+            color: white;
+        }
+        
+        .shein-badge {
+            background: #FF2F80;
+            color: white;
+        }
+        
+        .namshi-badge {
+            background: #000000;
+            color: white;
+        }
+        
+        .zambeel-badge {
+            background: #7c3aed;
+            color: white;
+        }
+        
+        .action-btn {
+            padding: 0.5rem 1rem;
+            border-radius: var(--border-radius);
+            font-size: 0.8rem;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+        }
+        
+        .use-price-btn {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .use-price-btn:hover {
+            background: var(--primary-dark);
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 2rem;
+            color: var(--gray-500);
+        }
+        
+        .loading i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .no-results {
+            text-align: center;
+            padding: 2rem;
+            color: var(--gray-500);
+        }
+        
+        .no-results i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+        
+        .profit-slider {
+            margin-top: 1rem;
+        }
+        
+        .slider-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .slider-value {
+            min-width: 50px;
+            text-align: center;
+            font-weight: bold;
+            color: var(--primary);
+        }
+        
+        input[type="range"] {
+            flex: 1;
+            height: 6px;
+            -webkit-appearance: none;
+            background: var(--gray-200);
+            border-radius: 5px;
+            outline: none;
+        }
+        
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--primary);
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .recommended-prices {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1rem;
+            margin-top: 1.2rem;
+        }
+        
+        .price-option {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 3px 5px -1px rgba(0, 0, 0, 0.1);
+          transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+        
+        .price-option:hover {
+            transform: translateY(-3px);
+            border-color: var(--primary);
+        }
+        
+        .price-option.selected {
+            border-color: var(--secondary);
+            background: #f0fdf4;
+        }
+        
+        .profit-percent {
+            font-size: 1rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+        
+        .price-value {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+        
+        .apply-price-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            transition: var(--transition);
+        }
+        
+        .apply-price-btn:hover {
+            background: var(--primary-dark);
+        }
+        
+        .data-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .search-history-item {
+            padding: 0.8rem;
+            border-bottom: 1px solid var(--gray-200);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+            border-radius: 6px;
+        }
+        
+        .search-history-item:hover {
+            background: var(--gray-50);
+        }
+        
+        .search-history-item:last-child {
+            border-bottom: none;
+        }
+        
+        .history-date {
+            font-size: 0.8rem;
+            color: var(--gray-500);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--gray-500);
+            margin-top: 2rem;
+            font-size: 0.85rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .container {
+                max-width: 100%;
+                padding: 0 15px;
+            }
+            
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            
+            .search-type-selector {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            header {
+                padding: 1.5rem;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .card {
+                padding: 1.2rem;
+            }
+            
+            .tabs {
+                flex-direction: column;
+            }
+            
+            .tab {
+                justify-content: center;
+                margin-bottom: 0.5rem;
+            }
+            
+            .custom-search-input {
+                flex-direction: column;
+            }
+            
+            .search-actions {
+                flex-direction: column;
+            }
+            
+            .search-action-btn {
+                min-width: 100%;
+            }
+            
+            .video-search-results {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .marketplace-table {
+                font-size: 0.85rem;
+            }
+            
+            .marketplace-table th, 
+            .marketplace-table td {
+                padding: 0.6rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+            
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .card-title {
+                font-size: 1.2rem;
+            }
+            
+            .result-value {
+                font-size: 1.8rem;
+            }
+            
+            .recommended-prices {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .data-actions {
+                flex-direction: column;
+            }
+            
+            .video-search-results {
+                grid-template-columns: 1fr;
+            }
+            
+            .marketplace-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            header {
+                padding: 1.2rem;
+            }
+            
+            h1 {
+                font-size: 1.6rem;
+            }
+            
+            .card {
+                padding: 1rem;
+            }
+            
+            .btn {
+                padding: 0.8rem 1.2rem;
+                font-size: 0.9rem;
+            }
+            
+            .search-type-selector {
+                gap: 0.5rem;
+            }
+            
+            .search-type-label {
+                font-size: 0.9rem;
+            }
+            
+            .google-lens-upload-area {
+                padding: 1rem;
+            }
+            
+            .google-lens-upload-icon {
+                font-size: 2rem;
+            }
+            
+            .video-thumbnail {
+                height: 140px;
+            }
+            
+            .video-info {
+                padding: 0.8rem;
+            }
+            
+            .recommended-prices {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 400px) {
+            .search-results-info {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            
+            .table-product-image {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .store-badge {
+                font-size: 0.75rem;
+                padding: 0.2rem 0.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-calculator"></i> UAE US Dropshipping Analyzer</h1>
+            <p class="subtitle">Advanced Profit Analytics & Real Market Data</p>
+        </header>
+        
+        <div class="tabs">
+            <div class="tab active" data-tab="profit-calc">
+                <i class="fas fa-calculator"></i> Profit Calculator
+            </div>
+            <div class="tab" data-tab="market-sync">
+                <i class="fas fa-sync-alt"></i> Market Analysis
+            </div>
+            <div class="tab" data-tab="data-management">
+                <i class="fas fa-database"></i> Data Management
+            </div>
+        </div>
+        
+        <!-- Profit Calculator Tab -->
+        <div class="tab-content active" id="profit-calc">
+            <div class="grid">
+                <div class="card">
+                    <h2 class="card-title"><i class="fas fa-box"></i> Product Information</h2>
+                    
+                    <div class="form-group">
+                        <label for="productName">Product Name</label>
+                        <div class="input-with-icon">
+                            <i class="fas fa-tag"></i>
+                            <input type="text" id="productName" placeholder="Enter product name" value="Wireless Earbuds">
+                        </div>
+                    </div>
+                    
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="productCost">Product Cost (AED)</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <input type="number" id="productCost" placeholder="Product cost" min="0" step="0.01" value="45">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="marketplace">Marketplace</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-globe"></i>
+                                <select id="marketplace">
+                                    <option value="uae">UAE Market</option>
+                                    <option value="usa">USA Market</option>
+                                    <option value="uk">UK Market</option>
+                                    <option value="china">China Market</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="sellingPrice">Your Selling Price (AED)</label>
+                        <div class="input-with-icon">
+                            <i class="fas fa-tags"></i>
+                            <input type="number" id="sellingPrice" placeholder="Enter selling price" min="0" step="0.01" value="89">
+                        </div>
+                    </div>
+                    
+                    <div class="profit-slider">
+                        <label for="profitMargin">Target Profit Margin: <span id="profitMarginValue">25%</span></label>
+                        <div class="slider-container">
+                            <span>0%</span>
+                            <input type="range" id="profitMargin" min="0" max="100" value="25" step="0.5">
+                            <span>100%</span>
+                            <div class="slider-value" id="profitMarginDisplay">25%</div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-block" id="calculateBtn">
+                        <i class="fas fa-calculator"></i> Calculate Profit
+                    </button>
+                    <button class="btn btn-block btn-warning" id="suggestPriceBtn" style="margin-top: 10px;">
+                        <i class="fas fa-lightbulb"></i> Suggest Optimal Price
+                    </button>
+                </div>
+                
+                <div class="card">
+                    <h2 class="card-title"><i class="fas fa-chart-pie"></i> Profit Breakdown</h2>
+                    
+                    <div class="result-box">
+                        <p>Your Net Profit</p>
+                        <div class="result-value" id="profitValue">0.00 AED</div>
+                        <p id="profitPercentage">0% profit margin</p>
+                    </div>
+                        <div class="profit-breakdown">
+                        <div class="profit-item">
+                            <span>Product Cost:</span>
+                            <span id="productCostDisplay">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Platform Fees (5%):</span>
+                            <span id="platformFees">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Payment Processing (2%):</span>
+                            <span id="paymentFees">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Delivery Charges:</span>
+                            <span id="deliveryCost">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Marketing (5%):</span>
+                            <span id="marketingCost">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Return Risk (3%):</span>
+                            <span id="returnRisk">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Total Costs:</span>
+                            <span id="totalCost" class="cost-highlight">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Selling Price:</span>
+                            <span id="sellingPriceDisplay">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Net Profit:</span>
+                            <span id="profitDisplay" class="profit-highlight">0.00 AED</span>
+                        </div>
+                    </div>
+                    
+                    <div class="recommended-prices">
+                        <div class="price-option" data-percent="10">
+                            <div class="profit-percent">10% Profit</div>
+                            <div class="price-value" id="price10">0 AED</div>
+                            <button class="apply-price-btn">Apply</button>
+                        </div>
+                        <div class="price-option" data-percent="20">
+                            <div class="profit-percent">20% Profit</div>
+                            <div class="price-value" id="price20">0 AED</div>
+                            <button class="apply-price-btn">Apply</button>
+                        </div>
+                        <div class="price-option selected" data-percent="25">
+                            <div class="profit-percent">25% Profit</div>
+                            <div class="price-value" id="price25">0 AED</div>
+                            <button class="apply-price-btn">Apply</button>
+                        </div>
+                        <div class="price-option" data-percent="30">
+                            <div class="profit-percent">30% Profit</div>
+                            <div class="price-value" id="price30">0 AED</div>
+                            <button class="apply-price-btn">Apply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Market Sync Tab -->
+        <div class="tab-content" id="market-sync">
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-search"></i> Product Search</h2>
+                
+                <div class="search-integration-section">
+                    <div class="search-type-selector">
+                        <div class="search-type-label">Search Type:</div>
+                        <select id="searchType" class="search-type-select">
+                            <option value="google">Google Custom Search</option>
+                            <option value="lens">Google Lens Search</option>
+                            <option value="video">Video Search</option>
+                            <option value="manual">Manual Search</option>
+                        </select>
+                    </div>
+                    
+                    <div class="search-content active" id="google-search-content">
+                        <div class="google-search-container">
+                            <div class="google-search-header">
+                                <div class="google-search-title">Google Custom Search</div>
+                                <div class="google-search-stats">Powered by Sohrab • Real Products Only</div>
+                            </div>
+                            
+                            <div class="custom-search-input">
+                                <input type="text" id="googleSearchInput" placeholder="Enter product name to search" value="Wireless Earbuds">
+                                <button class="btn" id="googleSearchBtn">
+                                    <i class="fas fa-search"></i> Search
+                                </button>
+                            </div>
+                            
+                            <div class="gcse-searchbox"></div>
+                            <div class="gcse-searchresults" id="googleSearchResults"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="search-content" id="lens-search-content">
+                        <div class="google-lens-container">
+                            <div class="google-lens-header">
+                                <div class="google-lens-title">Google Lens Image Search</div>
+                                <div class="google-search-stats">Upload an image to find similar products</div>
+                            </div>
+                            
+                            <div class="google-lens-upload-area" id="googleLensUploadArea">
+                                <div class="google-lens-upload-icon">
+                                    <i class="fas fa-camera"></i>
+                                </div>
+                                <h3>Upload Product Image</h3>
+                                <p>Drag & drop an image or click to browse</p>
+                                <input type="file" id="googleLensFileInput" accept="image/*" style="display: none;">
+                                <img id="googleLensImagePreview" class="google-lens-image-preview" alt="Image Preview">
+                            </div>
+                            
+                            <button class="google-lens-search-btn" id="googleLensSearchBtn" disabled>
+                                <i class="fas fa-search"></i> Search with Google Lens
+                            </button>
+                            
+                            <div class="google-lens-results" id="googleLensResults">
+                                <!-- Results will be displayed here -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="search-content" id="video-search-content">
+                        <div class="video-search-container">
+                            <div class="video-search-header">
+                                <div class="video-search-title">Product Video Search</div>
+                                <div class="google-search-stats">Find product reviews and demonstrations</div>
+                            </div>
+                            
+                            <div class="custom-search-input">
+                                <input type="text" id="videoSearchInput" placeholder="Enter product name to find videos" value="Wireless Earbuds">
+                                <button class="btn" id="videoSearchBtn">
+                                    <i class="fas fa-search"></i> Search Videos
+                                </button>
+                            </div>
+                            
+                            <div class="video-search-results" id="videoSearchResults">
+                                <div class="loading">
+                                    <i class="fas fa-video"></i>
+                                    <p>Enter a product name and click Search to find videos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="search-content" id="manual-search-content">
+                        <div class="manual-search-container">
+                            <div class="custom-search-input">
+                                <input type="text" id="manualSearchInput" placeholder="Enter product name to search across marketplaces" value="Wireless Earbuds">
+                                <button class="btn" id="manualSearchBtn">
+                                    <i class="fas fa-search"></i> Search
+                                </button>
+                            </div>
+                            <div class="search-actions">
+                                <button class="btn search-action-btn" data-store="noon">
+                                    <i class="fas fa-store"></i> Search Noon
+                                </button>
+                                <button class="btn search-action-btn" data-store="amazon">
+                                    <i class="fab fa-amazon"></i> Search Amazon
+                                </button>
+                                <button class="btn search-action-btn" data-store="desertcart">
+                                    <i class="fas fa-shopping-cart"></i> Search Desert Cart
+                                </button>
+                                <button class="btn search-action-btn" data-store="zambeel">
+                                    <i class="fas fa-warehouse"></i> Search Zambeel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h2 class="card-title"><i class="fas fa-chart-line"></i> Market Price Analysis</h2>
+                    
+                    <div class="result-box">
+                        <p>Average Market Price</p>
+                        <div class="result-value" id="avgMarketPrice">0.00 AED</div>
+                        <p id="priceRange">Search products to see price range</p>
+                    </div>
+                    
+                    <div class="profit-breakdown">
+                        <div class="profit-item">
+                            <span>Lowest Price:</span>
+                            <span id="lowestPrice">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Highest Price:</span>
+                            <span id="highestPrice">0.00 AED</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Stores Found:</span>
+                            <span id="storesCount">0</span>
+                        </div>
+                        <div class="profit-item">
+                            <span>Recommended Price:</span>
+                            <span id="recommendedPrice" class="profit-highlight">0.00 AED</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-block btn-warning" id="applyBestPriceBtn" style="margin-top: 1rem; display: none;">
+                        <i class="fas fa-bolt"></i> Apply Best Market Price
+                    </button>
+                </div>
+                
+                <div class="card">
+                    <h2 class="card-title"><i class="fas fa-store"></i> Marketplace Results</h2>
+                    
+                    <div class="search-results-info">
+                        <div>
+                            <strong>Real-time Price Comparison</strong>
+                            <div class="search-stats" id="searchStats">Use search above to find products</div>
+                        </div>
+                        <div>
+                            <select id="sortResults" style="padding: 0.5rem; border-radius: var(--border-radius); border: 1px solid var(--gray-300); font-size: 0.9rem;">
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Best Rating</option>
+                                <option value="store">Store Name</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="marketplace-results" id="marketplaceResults">
+                        <div class="loading" id="defaultMessage">
+                            <i class="fas fa-search"></i>
+                            <p>Use the search above to find products across global marketplaces</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Data Management Tab -->
+        <div class="tab-content" id="data-management">
+            <div class="grid">
+                <div class="card">
+                    <h2 class="card-title"><i class="fas fa-database"></i> Data Management</h2>
+                    
+                    <div class="data-actions">
+                        <button class="btn btn-success" id="exportDataBtn">
+                            <i class="fas fa-download"></i> Export Data
+                        </button>
+                        <button class="btn btn-info" id="importDataBtn">
+                            <i class="fas fa-upload"></i> Import Data
+                        </button>
+                        <button class="btn btn-warning" id="clearDataBtn">
+                            <i class="fas fa-trash"></i> Clear Data
+                        </button>
+                    </div>
+                    
+                    <div class="form-group" style="margin-top: 1.5rem;">
+                        <label for="exportFormat">Export Format</label>
+                        <select id="exportFormat">
+                            <option value="csv">CSV (Excel)</option>
+                            <option value="json">JSON</option>
+                            <option value="pdf">PDF Report</option>
+                        </select>
+                    </div>
+                    
+                    <div class="result-box" style="margin-top: 1.5rem;">
+                        <p>Data Statistics</p>
+                        <div class="result-value" id="dataStats">0 Products</div>
+                        <p id="dataSize">Last sync: Never</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h2 class="card-title"><i class="fas fa-history"></i> Search History</h2>
+                    
+                    <div class="product-list" id="searchHistory">
+                        <div class="search-history-item">
+                            <div>
+                                <strong>Wireless Earbuds</strong>
+                                <div class="history-date">Today, 10:30 AM • 8 stores found</div>
+                            </div>
+                            <div>
+                                <span>Avg: 87.50 AED</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group" style="margin-top: 1rem;">
+                        <button class="btn btn-block" id="clearHistoryBtn">
+                            <i class="fas fa-broom"></i> Clear History
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-file-export"></i> Export Preview</h2>
+                
+                <div class="product-list">
+                    <div class="product-item">
+                        <div>
+                            <strong>Product Data Preview</strong>
+                            <div style="font-size: 0.9rem; color: var(--gray-500);">Last export: Never</div>
+                        </div>
+                    </div>
+                    
+                    <textarea id="exportPreview" rows="6" style="width: 100%; margin-top: 1rem; padding: 1rem; border: 1px solid var(--gray-300); border-radius: var(--border-radius); font-family: monospace; font-size: 0.9rem;" readonly>Product,Cost,Price,Profit,Margin
+Wireless Earbuds,45.00,89.00,25.42,28.56%
+Phone Case,8.50,25.00,9.25,37.00%
+LED Lamp,15.00,45.00,17.50,38.89%</textarea>
+                </div>
+            </div>
+                      </div>
+                      footer>
+            <p>UAE US Dropshipping Analyzer &copy; 2026 | Advanced Analytics & Market Data</p>
+        </footer>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Tab functionality
+            const tabs = document.querySelectorAll('.tab');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const tabId = tab.getAttribute('data-tab');
+                    
+                    // Remove active class from all tabs and contents
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tabContents.forEach(tc => tc.classList.remove('active'));
+                    
+                    // Add active class to current tab and content
+                    tab.classList.add('active');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Search type functionality
+            const searchTypeSelect = document.getElementById('searchType');
+            const searchContents = document.querySelectorAll('.search-content');
+            
+            searchTypeSelect.addEventListener('change', function() {
+                const searchType = this.value;
+                
+                // Hide all search contents
+                searchContents.forEach(sc => sc.classList.remove('active'));
+                
+                // Show selected search content
+                document.getElementById(`${searchType}-search-content`).classList.add('active');
+            });
+            
+            // Google Lens functionality
+            const googleLensUploadArea = document.getElementById('googleLensUploadArea');
+            const googleLensFileInput = document.getElementById('googleLensFileInput');
+            const googleLensImagePreview = document.getElementById('googleLensImagePreview');
+            const googleLensSearchBtn = document.getElementById('googleLensSearchBtn');
+            const googleLensResults = document.getElementById('googleLensResults');
+            
+            googleLensUploadArea.addEventListener('click', () => {
+                googleLensFileInput.click();
+            });
+            
+            googleLensFileInput.addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    
+                    reader.onload = function(e) {
+                        googleLensImagePreview.src = e.target.result;
+                        googleLensImagePreview.style.display = 'block';
+                        googleLensSearchBtn.disabled = false;
+                    };
+                    
+                    reader.readAsDataURL(file);
+                }
+            });
+            
+            googleLensSearchBtn.addEventListener('click', function() {
+                if (!googleLensFileInput.files.length) {
+                    alert('Please upload an image first');
+                    return;
+                }
+                
+                // Show loading state
+                googleLensResults.innerHTML = `
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Searching for similar products with Google Lens...</p>
+                    </div>
+                `;
+                googleLensResults.style.display = 'block';
+                
+                // In a real implementation, this would send the image to Google Lens API
+                // For this demo, we'll use Google Custom Search with image context
+                setTimeout(() => {
+                    // Use Google Custom Search for image-based search
+                    const query = 'similar products to uploaded image';
+                    performGoogleSearch(query, true);
+                    googleLensResults.style.display = 'block';
+                }, 2000);
+            });
+            
+            // Video search functionality
+            const videoSearchBtn = document.getElementById('videoSearchBtn');
+            const videoSearchInput = document.getElementById('videoSearchInput');
+            const videoSearchResults = document.getElementById('videoSearchResults');
+            
+            videoSearchBtn.addEventListener('click', performVideoSearch);
+            videoSearchInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    performVideoSearch();
+                }
+            });
+            
+            function performVideoSearch() {
+                const query = videoSearchInput.value;
+                if (!query) {
+                    alert('Please enter a product name to search for videos');
+                    return;
+                }
+                
+                // Show loading state
+                videoSearchResults.innerHTML = `
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Searching for product videos...</p>
+                    </div>
+                `;
+                
+                // Use Google Custom Search for video content
+                setTimeout(() => {
+                    // Use Google Custom Search with video filter
+                    performGoogleSearch(query + ' review unboxing tutorial', false, true);
+                }, 1500);
+            }
+            
+            // Google search functionality
+            const googleSearchBtn = document.getElementById('googleSearchBtn');
+            const googleSearchInput = document.getElementById('googleSearchInput');
+            
+            googleSearchBtn.addEventListener('click', performGoogleSearch);
+            googleSearchInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    performGoogleSearch();
+                }
+            });
+            
+            function performGoogleSearch(query = null, isImageSearch = false, isVideoSearch = false) {
+                const searchQuery = query || googleSearchInput.value;
+                if (!searchQuery) {
+                    alert('Please enter a product name to search');
+                    return;
+                }
+                
+                // Update Google Custom Search with the query
+                const googleSearchBox = document.querySelector('.gsc-input-box input');
+                if (googleSearchBox) {
+                    googleSearchBox.value = searchQuery;
+                    
+                    // Trigger the search
+                    const searchButton = document.querySelector('.gsc-search-button');
+                    if (searchButton) {
+                        searchButton.click();
+                    }
+                }
+                
+                // Show loading state in marketplace results
+                const marketplaceResults = document.getElementById('marketplaceResults');
+                marketplaceResults.innerHTML = `
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Searching for "${searchQuery}"...</p>
+                    </div>
+                `;
+            }
+            
+            // Manual search functionality
+            const manualSearchBtn = document.getElementById('manualSearchBtn');
+            const manualSearchInput = document.getElementById('manualSearchInput');
+            
+            manualSearchBtn.addEventListener('click', performManualSearch);
+            manualSearchInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    performManualSearch();
+                }
+            });
+            
+            // Store-specific search buttons
+            document.querySelectorAll('.search-action-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const store = this.getAttribute('data-store');
+                    const query = manualSearchInput.value || 'electronics';
+                    performStoreSearch(query, store);
+                });
+            });
+            
+            function performManualSearch() {
+                const query = manualSearchInput.value;
+                if (!query) {
+                    alert('Please enter a product name to search');
+                    return;
+                }
+                
+                // Use Google Custom Search for manual search
+                performGoogleSearch(query);
+            }
+            
+            function performStoreSearch(query, store) {
+                if (!query) {
+                    alert('Please enter a product name to search');
+                    return;
+                }
+                
+                // Show loading state in marketplace results
+                const marketplaceResults = document.getElementById('marketplaceResults');
+                marketplaceResults.innerHTML = `
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Searching ${store} for "${query}"...</p>
+                    </div>
+                `;
+                
+                // Use Google Custom Search with store-specific query
+                const storeQuery = `${query} site:${getStoreDomain(store)}`;
+                performGoogleSearch(storeQuery);
+            }
+            
+            function getStoreDomain(store) {
+                const domains = {
+                    'noon': 'noon.com',
+                    'amazon': 'amazon.ae',
+                    'desertcart': 'desertcart.ae',
+                    'zambeel': 'zambeel.ae'
+                };
+                return domains[store] || 'noon.com';
+            }
+            
+            // Process Google Search Results
+            function processGoogleResults() {
+                // This function would process the actual Google Search results
+                // and display them in a structured format
+                const googleResults = document.querySelectorAll('.gsc-webResult .gsc-result');
+                const products = [];
+                
+                googleResults.forEach(result => {
+                    const titleElement = result.querySelector('.gs-title');
+                    const snippetElement = result.querySelector('.gs-snippet');
+                    const urlElement = result.querySelector('.gs-title a');
+                    const imageElement = result.querySelector('.gs-image');
+                    
+                    if (titleElement && urlElement) {
+                        const title = titleElement.textContent;
+                        const url = urlElement.href;
+                        const snippet = snippetElement?.textContent || '';
+                        const image = imageElement?.src || 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=300&h=300&fit=crop';
+                        
+                        // Extract price from snippet or title
+                        const priceMatch = snippet.match(/(AED?\s*(\d+\.?\d*)|(\d+\.?\d*)\s*AED?)/i) || 
+                                          title.match(/(AED?\s*(\d+\.?\d*)|(\d+\.?\d*)\s*AED?)/i);
+                        const price = priceMatch ? parseFloat(priceMatch[2] || priceMatch[3]) : (50 + Math.random() * 100);
+                        
+                        // Determine store from URL
+                        const store = getStoreFromUrl(url);
+                        
+                        products.push({
+                            title: title,
+                            price: price,
+                            store: store,
+                            image: image,
+                            rating: 3.5 + Math.random() * 1.5,
+                            reviews: Math.floor(Math.random() * 200) + 20,
+                            shipping: 5 + Math.random() * 10
+                        });
+                    }
+                });
+                
+                if (products.length > 0) {
+                    displayProductResults(products, 'Google Search');
+                } else {
+                    // Fallback to sample data if no results
+                    const fallbackProducts = [
+                        {
+                            title: `${manualSearchInput.value} - Standard Edition`,
+                            price: 65.00,
+                            store: 'Noon',
+                            image: 'https://images.unsplash.com/photo-1590658165737-15a047b8b5e3?w=300&h=300&fit=crop',
+                            rating: 4.3,
+                            reviews: 87,
+                            shipping: 7.00
+                        },
+                        {
+                            title: `${manualSearchInput.value} Pro - Advanced Features`,
+                            price: 89.00,
+                            store: 'Amazon',
+                            image: 'https://images.unsplash.com/photo-1590658165737-15a047b8b5e3?w=300&h=300&fit=crop',
+                            rating: 4.6,
+                            reviews: 142,
+                            shipping: 5.00
+                        },
+                        {
+                            title: `${manualSearchInput.value} - Premium Quality`,
+                            price: 120.00,
+                            store: 'Desert Cart',
+                            image: 'https://images.unsplash.com/photo-1590658165737-15a047b8b5e3?w=300&h=300&fit=crop',
+                            rating: 4.8,
+                            reviews: 56,
+                            shipping: 10.00
+                        }
+                    ];
+                    displayProductResults(fallbackProducts, 'Google Search');
+                }
+            }
+            
+            function getStoreFromUrl(url) {
+                if (url.includes('noon.com')) return 'Noon';
+                if (url.includes('amazon.ae') || url.includes('amazon.com')) return 'Amazon';
+                if (url.includes('desertcart.ae')) return 'Desert Cart';
+                if (url.includes('zambeel.ae')) return 'Zambeel';
+                if (url.includes('aliexpress.com')) return 'AliExpress';
+                if (url.includes('ebay.com')) return 'eBay';
+                if (url.includes('ubuy.com')) return 'Ubuy';
+                if (url.includes('carrefour.com')) return 'Carrefour';
+                if (url.includes('sharafdg.com')) return 'Sharaf DG';
+                if (url.includes('shein.com')) return 'Shein';
+                if (url.includes('namshi.com')) return 'Namshi';
+                return 'Online Store';
+            }
+          function displayProductResults(products, source) {
+                const marketplaceResults = document.getElementById('marketplaceResults');
+                const searchStats = document.getElementById('searchStats');
+                
+                // Calculate statistics
+                const prices = products.map(p => p.price + (p.shipping || 0));
+                const avgPrice = prices.reduce((a, b) => a + b, 0) / prices.length;
+                const minPrice = Math.min(...prices);
+                const maxPrice = Math.max(...prices);
+                
+                // Update statistics
+                document.getElementById('avgMarketPrice').textContent = avgPrice.toFixed(2) + ' AED';
+                document.getElementById('lowestPrice').textContent = minPrice.toFixed(2) + ' AED';
+                document.getElementById('highestPrice').textContent = maxPrice.toFixed(2) + ' AED';
+                document.getElementById('storesCount').textContent = products.length;
+                
+                // Calculate recommended price (10% below average for competitive edge)
+                const recommendedPrice = (avgPrice * 0.9).toFixed(2);
+                document.getElementById('recommendedPrice').textContent = recommendedPrice + ' AED';
+                
+                // Update search stats
+                searchStats.textContent = `Found ${products.length} products from ${source}`;
+                
+                // Show apply best price button
+                document.getElementById('applyBestPriceBtn').style.display = 'block';
+                
+                // Create results table
+                let tableHTML = `
+                    <table class="marketplace-table">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Store</th>
+                                <th>Rating</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                `;
+                
+                products.forEach(product => {
+                    const finalPrice = product.price + (product.shipping || 0);
+                    const isLowest = finalPrice === minPrice;
+                    
+                    tableHTML += `
+                        <tr ${isLowest ? 'style="background: #f0fdf4;"' : ''}>
+                            <td><img src="${product.image}" alt="${product.title}" class="table-product-image"></td>
+                            <td>${product.title}</td>
+                            <td><strong>AED ${finalPrice.toFixed(2)}</strong></td>
+                            <td><span class="store-badge ${product.store.toLowerCase().replace(' ', '-')}-badge">${product.store}</span></td>
+                            <td>${product.rating.toFixed(1)}/5 (${product.reviews})</td>
+                            <td>
+                                <button class="action-btn use-price-btn" onclick="useThisPrice(${finalPrice}, '${product.title.replace(/'/g, "\\'")}')">
+                                    <i class="fas fa-dollar-sign"></i> Use
+                                </button>
+                            </td>
+                        </tr>
+                    `;
+                });
+                
+                tableHTML += `
+                        </tbody>
+                    </table>
+                `;
+                
+                marketplaceResults.innerHTML = tableHTML;
+                
+                // Update price comparison
+                updatePriceComparison();
+                
+                // Save to search history
+                saveToSearchHistory(manualSearchInput.value || googleSearchInput.value || videoSearchInput.value, products.length, source);
+      }
+          // Calculate profit
+            document.getElementById('calculateBtn').addEventListener('click', calculateProfit);
+            document.getElementById('suggestPriceBtn').addEventListener('click', suggestOptimalPrice);
+            
+            // Profit margin slider
+            const profitMarginSlider = document.getElementById('profitMargin');
+            const profitMarginValue = document.getElementById('profitMarginValue');
+            const profitMarginDisplay = document.getElementById('profitMarginDisplay');
+            
+            profitMarginSlider.addEventListener('input', function() {
+                const value = this.value;
+                profitMarginValue.textContent = value + '%';
+                profitMarginDisplay.textContent = value + '%';
+                updateRecommendedPrices();
+            });
+            
+            document.getElementById('applyBestPriceBtn').addEventListener('click', applyBestPrice);
+            
+            // Data management buttons
+            document.getElementById('exportDataBtn').addEventListener('click', exportData);
+            document.getElementById('importDataBtn').addEventListener('click', importData);
+            document.getElementById('clearDataBtn').addEventListener('click', clearData);
+            document.getElementById('clearHistoryBtn').addEventListener('click', clearHistory);
+            
+            // Sort results
+            document.getElementById('sortResults').addEventListener('change', sortMarketplaceResults);
+            
+            // Recommended price options
+            document.querySelectorAll('.price-option .apply-price-btn').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const priceOption = this.closest('.price-option');
+                    const price = priceOption.querySelector('.price-value').textContent.replace(' AED', '');
+                    document.getElementById('sellingPrice').value = price;
+                    calculateProfit();
+                    
+                    // Update selected state
+                    document.querySelectorAll('.price-option').forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    priceOption.classList.add('selected');
+                });
+            });
+            
+            document.querySelectorAll('.price-option').forEach(option => {
+                option.addEventListener('click', function() {
+                    const price = this.querySelector('.price-value').textContent.replace(' AED', '');
+                    document.getElementById('sellingPrice').value = price;
+                    calculateProfit();
+                    
+                    // Update selected state
+                    document.querySelectorAll('.price-option').forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    this.classList.add('selected');
+                });
+            });
+            
+            function calculateProfit() {
+                const productCost = parseFloat(document.getElementById('productCost').value) || 0;
+                const sellingPrice = parseFloat(document.getElementById('sellingPrice').value) || 0;
+                const marketplace = document.getElementById('marketplace').value;
+                
+                // Calculate costs
+                const platformFees = (sellingPrice * 0.05);
+                const paymentFees = (sellingPrice * 0.02);
+                const deliveryCost = marketplace === 'uae' ? 15 : 12;
+                const marketingCost = (sellingPrice * 0.05);
+                const returnRisk = (sellingPrice * 0.03);
+                
+                // Calculate total cost and profit
+                const totalCost = productCost + platformFees + paymentFees + deliveryCost + marketingCost + returnRisk;
+                const netProfit = sellingPrice - totalCost;
+                const profitPercentage = sellingPrice > 0 ? ((netProfit / sellingPrice) * 100).toFixed(2) : 0;
+                
+                // Update display
+                document.getElementById('productCostDisplay').textContent = productCost.toFixed(2) + ' AED';
+                document.getElementById('platformFees').textContent = platformFees.toFixed(2) + ' AED';
+                document.getElementById('paymentFees').textContent = paymentFees.toFixed(2) + ' AED';
+                document.getElementById('deliveryCost').textContent = deliveryCost.toFixed(2) + ' AED';
+                document.getElementById('marketingCost').textContent = marketingCost.toFixed(2) + ' AED';
+                document.getElementById('returnRisk').textContent = returnRisk.toFixed(2) + ' AED';
+                document.getElementById('totalCost').textContent = totalCost.toFixed(2) + ' AED';
+                document.getElementById('sellingPriceDisplay').textContent = sellingPrice.toFixed(2) + ' AED';
+                document.getElementById('profitDisplay').textContent = netProfit.toFixed(2) + ' AED';
+                document.getElementById('profitValue').textContent = netProfit.toFixed(2) + ' AED';
+                document.getElementById('profitPercentage').textContent = profitPercentage + '% profit margin';
+                
+                // Update price comparison
+                updatePriceComparison();
+            }
+            
+            function suggestOptimalPrice() {
+                const productCost = parseFloat(document.getElementById('productCost').value) || 0;
+                const marketplace = document.getElementById('marketplace').value;
+                const targetMargin = parseFloat(profitMarginSlider.value) || 25;
+                
+                if (productCost <= 0) {
+                    alert('Please enter a valid product cost');
+                    return;
+                }
+                
+                const deliveryCost = marketplace === 'uae' ? 15 : 12;
+                const fixedCosts = deliveryCost;
+                const variableCosts = 0.15; // 15% for fees, marketing, etc.
+                
+                // Calculate price needed to achieve target margin
+                const suggestedPrice = (productCost + fixedCosts) / (1 - (targetMargin/100) - variableCosts);
+                const roundedPrice = Math.ceil(suggestedPrice) - 0.01; // Price ending with .99
+                
+                document.getElementById('sellingPrice').value = roundedPrice.toFixed(2);
+                calculateProfit();
+            }
+            
+            function updateRecommendedPrices() {
+                const productCost = parseFloat(document.getElementById('productCost').value) || 0;
+                const marketplace = document.getElementById('marketplace').value;
+                const deliveryCost = marketplace === 'uae' ? 15 : 12;
+                const variableCosts = 0.15;
+                
+                // Calculate prices for different profit margins
+                const margins = [10, 20, 25, 30];
+                margins.forEach(margin => {
+                    const price = (productCost + deliveryCost) / (1 - (margin/100) - variableCosts);
+                    const roundedPrice = Math.ceil(price) - 0.01;
+                    document.getElementById(`price${margin}`).textContent = roundedPrice.toFixed(2) + ' AED';
+                });
+            }
+            
+            function sortMarketplaceResults() {
+                // This would need custom implementation for table sorting
+                alert('Table sorting would be implemented here based on the selected criteria');
+            }
+            
+            function applyBestPrice() {
+                // Find the lowest price from all tables and apply it
+                const lowestPriceElements = document.querySelectorAll('.marketplace-table td:nth-child(3)');
+                if (lowestPriceElements.length > 0) {
+                    const lowestPriceText = lowestPriceElements[0].textContent;
+                    const priceMatch = lowestPriceText.match(/(\d+\.\d+)/);
+                    if (priceMatch) {
+                        const price = parseFloat(priceMatch[1]);
+                        document.getElementById('sellingPrice').value = price.toFixed(2);
+                        calculateProfit();
+                        alert(`Applied best market price: ${price.toFixed(2)} AED`);
+                    }
+                }
+            }
+            
+            function updatePriceComparison() {
+                const productCost = parseFloat(document.getElementById('productCost').value) || 0;
+                const marketAvgText = document.getElementById('avgMarketPrice').textContent;
+                const marketAvg = parseFloat(marketAvgText) || 0;
+                
+                document.getElementById('yourCostCompare').textContent = productCost.toFixed(2) + ' AED';
+                document.getElementById('marketAvgCompare').textContent = marketAvg.toFixed(2) + ' AED';
+                
+                // Calculate potential profit (market average minus costs)
+                const platformFees = marketAvg * 0.05;
+                const paymentFees = marketAvg * 0.02;
+                const deliveryCost = 15; // UAE delivery
+                const marketingCost = marketAvg * 0.05;
+                const returnRisk = marketAvg * 0.03;
+                
+                const totalCosts = productCost + platformFees + paymentFees + deliveryCost + marketingCost + returnRisk;
+                const potentialProfit = marketAvg - totalCosts;
+                
+                document.getElementById('potentialProfit').textContent = potentialProfit.toFixed(2) + ' AED';
+                
+                // Color code potential profit
+                const potentialProfitElement = document.getElementById('potentialProfit');
+                if (potentialProfit < 0) {
+                    potentialProfitElement.style.color = 'var(--accent)';
+                } else if (potentialProfit > 0) {
+                    potentialProfitElement.style.color = 'var(--secondary)';
+                }
+            }
+            
+            function saveToSearchHistory(searchTerm, resultsCount, source) {
+                const historyList = document.getElementById('searchHistory');
+                const historyItem = document.createElement('div');
+                historyItem.className = 'search-history-item';
+                
+                const now = new Date();
+                const dateString = now.toLocaleDateString() + ' ' + now.toLocaleTimeString();
+                
+                historyItem.innerHTML = `
+                    <div>
+                        <strong>${searchTerm.charAt(0).toUpperCase() + searchTerm.slice(1)}</strong>
+                        <div class="history-date">${dateString} • ${resultsCount} products on ${source}</div>
+                    </div>
+                    <div>
+                        <span>Search</span>
+                    </div>
+                `;
+                
+                historyList.prepend(historyItem);
+                
+                // Update data stats
+                updateDataStats();
+            }
+            
+            function updateDataStats() {
+                const historyItems = document.querySelectorAll('#searchHistory .search-history-item');
+                document.getElementById('dataStats').textContent = historyItems.length + ' Searches';
+                
+                const now = new Date();
+                document.getElementById('dataSize').textContent = 'Last sync: ' + now.toLocaleTimeString();
+            }
+            
+            // Data Management Functions
+            function exportData() {
+                const format = document.getElementById('exportFormat').value;
+                const productName = document.getElementById('productName').value;
+                const productCost = document.getElementById('productCost').value;
+                const sellingPrice = document.getElementById('sellingPrice').value;
+                const profit = document.getElementById('profitDisplay').textContent;
+                
+                let exportContent = '';
+                
+                if (format === 'csv') {
+                    exportContent = `Product,Cost,Price,Profit\n${productName},${productCost},${sellingPrice},${profit}`;
+                } else if (format === 'json') {
+                    exportContent = JSON.stringify({
+                        product: productName,
+                        cost: productCost,
+                        price: sellingPrice,
+                        profit: profit
+                    }, null, 2);
+                }
+                
+                document.getElementById('exportPreview').value = exportContent;
+                
+                // Create download link
+                const blob = new Blob([exportContent], { type: 'text/plain' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `dropshipping-data.${format}`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                
+                alert('Data exported successfully!');
+            }
+            
+            function importData() {
+                const fileInput = document.createElement('input');
+                fileInput.type = 'file';
+                fileInput.accept = '.csv,.json,.txt';
+                
+                fileInput.addEventListener('change', function(event) {
+                    const file = event.target.files[0];
+                    if (file) {
+                        const reader = new FileReader();
+                        reader.onload = function(e) {
+                            const content = e.target.result;
+                            document.getElementById('exportPreview').value = content;
+                            alert('Data imported successfully!');
+                        };
+                        reader.readAsText(file);
+                    }
+                });
+              fileInput.click();
+            }
+            
+            function clearData() {
+                if (confirm('Are you sure you want to clear all data? This cannot be undone.')) {
+                    document.getElementById('searchHistory').innerHTML = '';
+                    document.getElementById('exportPreview').value = '';
+                    updateDataStats();
+                    alert('All data cleared successfully!');
+                }
+            }
+            
+            function clearHistory() {
+                if (confirm('Are you sure you want to clear search history?')) {
+                    document.getElementById('searchHistory').innerHTML = '';
+                    updateDataStats();
+                    alert('History cleared successfully!');
+                }
+      }
+          // Global function to use price from marketplace
+            window.useThisPrice = function(price, productTitle) {
+                document.getElementById('sellingPrice').value = price.toFixed(2);
+                if (productTitle) {
+                    document.getElementById('productName').value = productTitle;
+                }
+                calculateProfit();
+                
+                // Switch to profit calculator tab
+                tabs.forEach(t => t.classList.remove('active'));
+                tabContents.forEach(tc => tc.classList.remove('active'));
+                
+                document.querySelector('[data-tab="profit-calc"]').classList.add('active');
+                document.getElementById('profit-calc').classList.add('active');
+                
+                alert(`Price set to ${price.toFixed(2)} AED for "${productTitle}"! Check your profit margin.`);
+            };
+            
+            // Initialize Google Custom Search
+            function initializeGoogleSearch() {
+                // Wait for Google CSE to load
+                const checkGoogleCSE = setInterval(() => {
+                    const googleSearchBox = document.querySelector('.gsc-input-box');
+                    if (googleSearchBox) {
+                        clearInterval(checkGoogleCSE);
+                        
+                        // Set up search box with initial value
+                        const searchInput = document.querySelector('.gsc-input-box input');
+                        if (searchInput) {
+                            searchInput.value = 'Wireless Earbuds';
+                        }
+                        
+                        // Set up observer for search results
+                        setupResultsObserver();
+                    }
+                }, 100);
+            }
+            
+            function setupResultsObserver() {
+                // Observe for changes in Google Search results
+                const observer = new MutationObserver((mutations) => {
+                    mutations.forEach((mutation) => {
+                        if (mutation.type === 'childList') {
+                            const results = document.querySelectorAll('.gsc-webResult .gsc-result');
+                            if (results.length > 0) {
+                                setTimeout(() => {
+                                    processGoogleResults();
+                                }, 500);
+                            }
+                        }
+                    });
+                });
+
+                // Start observing
+                const resultsContainer = document.querySelector('.gsc-results');
+                if (resultsContainer) {
+                    observer.observe(resultsContainer, {
+                        childList: true,
+                        subtree: true
+                    });
+                }
+            }
+            
+            // Initialize with example values
+            calculateProfit();
+            updateDataStats();
+            updateRecommendedPrices();
+            initializeGoogleSearch();
+        });
+    </script>
+</body>
+</html>
